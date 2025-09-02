@@ -2,7 +2,7 @@ spring:
   application:
     name: risk-analyzer-backend
   datasource:
-    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME: riskdb}
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:riskdb}
     username: ${DB_USER:postgres}
     password: ${DB_PASS:postgres}
   jpa:
